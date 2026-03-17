@@ -1,2 +1,2 @@
 ## what the hell is this
-_Metrics refers to the specific spatial measurements and dimensions you establish for your game level, expressed in Quake units. These are the foundational numbers that define how your game space feels to play in — things like hallway width, ceiling height, door dimensions, stair step height, and player movement clearances._
+_Metrics (in terms of Quake specifically) refers to the specific spatial measurements and dimensions you establish for your game level, expressed in Quake units. These are the foundational numbers that define how your game space feels to play in — things like hallway width, ceiling height, door dimensions, stair step height, and player movement clearances._
