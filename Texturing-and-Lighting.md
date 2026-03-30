@@ -1,6 +1,8 @@
 TODOS: Add images and write a brief description of how I used Texturing and Lighting for this map to enhance the theme and design.
 
+# Lighting the Map
 ## Immersion and Theme
+<img width="1599" alt="Screenshot 2026-03-30 155009" src="https://github.com/user-attachments/assets/bb9df08d-2731-42b5-b4f5-b4715c8efaad" />
 
 ## Guidance and Orientation
 
