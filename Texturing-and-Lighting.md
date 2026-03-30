@@ -5,9 +5,8 @@
 The goal of lighting is important not only for immersion but good lighting in a levels design provides subtle visual cues to the player about important objects or places. I used semi lights for highlighting weapons since items being highlighted is not something in Quake by default, at least when I started this map.
 <img width="900" alt="Screenshot 2026-03-30 155009" src="https://github.com/user-attachments/assets/bb9df08d-2731-42b5-b4f5-b4715c8efaad" />
 The object in the picture is intended to be a scaffolding and the I placed light entities on each elevation level of the scaffolding so the player knows where to go since it was very dark before. 
----
+
 Here is a bathroom I modeled in the map for a player to spawn in. It has to me the best lighting right now and it highlights the items in it the best.
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3f0b1131-d2bb-4e65-a154-7fa8b4474db3" />
 
 ## Guidance and Orientation
-
