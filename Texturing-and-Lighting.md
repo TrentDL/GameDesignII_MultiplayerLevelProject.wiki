@@ -10,3 +10,4 @@ Here is a bathroom I modeled in the map for a player to spawn in. It has to me t
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3f0b1131-d2bb-4e65-a154-7fa8b4474db3" />
 
 ## Guidance and Orientation
+TODOS: unlit textures  of my fav rooms
