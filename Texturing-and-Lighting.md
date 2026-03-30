@@ -14,3 +14,5 @@ TODOS: unlit textures  of my fav rooms
 When trying to learn architecture I had trouble visualizing in my head how lighting was supposed to be lit and there aren't a lot of examples in the game for very high tech laboratory style places I had to 'feel it out'. Since the map is inspired by _Rayman Raving Rabbids_ I use images of the bases from that game as a guide for lighting the rooms since it was what I was going for.
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8deefffc-1144-47f8-8428-714eede8df3b" />
+
+# Texturing the Map
