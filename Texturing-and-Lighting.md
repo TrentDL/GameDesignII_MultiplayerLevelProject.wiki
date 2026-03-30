@@ -20,6 +20,8 @@ When trying to learn architecture I had trouble visualizing in my head how light
 # Texturing the Map
 
 ## Immersion and Theme
+Sightlines are a good way to show the player where they can go when they start playing a deathmatch. since this map is 'high tech' themed I had the opportunity to add doorways that stick out immediately like in this picture below, the corridor on the left is visibly different from the one on the right. This is my attempt to help the player tell if these paths are different. 
+<img width="900"alt="image" src="https://github.com/user-attachments/assets/543c9eb4-b9ad-4ba5-9d53-f96cbcd44338" />
 
 
 ## Guidance and Orientation
