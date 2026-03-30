@@ -1,6 +1,6 @@
-TODOS: Add images and write a brief description of how I used Texturing and Lighting for this map to enhance the theme and design.
+//TODOS: Add images and write a brief description of how I used Texturing and Lighting for this map to enhance the theme and design.//
 
-# Lighting the Map
+# Lighting the Map/
 ## Immersion and Theme
 The goal of lighting is important not only for immersion but good lighting in a levels design provides subtle visual cues to the player about important objects or places.
 
