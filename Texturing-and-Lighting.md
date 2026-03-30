@@ -17,3 +17,8 @@ When trying to learn architecture I had trouble visualizing in my head how light
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8deefffc-1144-47f8-8428-714eede8df3b" />
 
 # Texturing the Map
+
+## Immersion and Theme
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4d998890-f6f9-4bd4-8fe0-73f936217bc8" />
+
+## Guidance and Orientation
