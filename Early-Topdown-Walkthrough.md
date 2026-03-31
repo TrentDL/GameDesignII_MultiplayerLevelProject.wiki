@@ -1,1 +1,0 @@
-TODOS: insert images and vod
