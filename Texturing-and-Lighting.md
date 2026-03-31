@@ -26,3 +26,5 @@ Sightlines are a good way to show the player where they can go when they start p
 
 
 ## Guidance and Orientation
+TODOS:
+I made 
