@@ -26,5 +26,8 @@ Sightlines are a good way to show the player where they can go when they start p
 
 
 ## Guidance and Orientation
-TODOS:
-I made 
+This screen shot shows where I applied some of the John Romero rules for helping players recognize when they have entered a different location by changing the texture of the floor when they have entered a new room. 
+
+In this picture I also used sign decal textures to help guide the players attention to that area.
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/c6848958-6e13-4789-b561-2eb2e32e2bff" />
+
