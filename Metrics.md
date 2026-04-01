@@ -1,1 +1,1 @@
-## This is my first multiplayer map, so metrics are a bit wonky but in I would have liked the height of stair step units to be 64 units in height and the width to be 156 units in width and or bigger depending on if the level is for multiplayer deathmatch or singleplayer.
+This is my first multiplayer map, so metrics are a bit wonky but in I would have liked the height of stair step units to be 64 units in height and the width to be 156 units in width and or bigger depending on if the level is for multiplayer deathmatch.
