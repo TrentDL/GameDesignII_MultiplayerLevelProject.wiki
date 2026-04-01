@@ -1,2 +1,1 @@
-## what the hell is this
-TODOS: Metrics (in context of Quake) refers to the specific spatial measurements and dimensions you establish for your game level, expressed in Quake units. These are the foundational numbers that define how your game space feels to play in — things like hallway width, ceiling height, door dimensions, stair step height, and player movement clearances.
+## This is my first multiplayer map, so metrics are a bit wonky but in I would have liked the height of stair step units to be 64 units in height and the width to be 156 units in width and or bigger depending on if the level is for multiplayer deathmatch or singleplayer.
